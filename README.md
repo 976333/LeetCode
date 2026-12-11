@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2427-number-of-common-factors](https://github.com/976333/LeetCode/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/976333/LeetCode/tree/master/2469-convert-the-temperature) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/976333/LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2582-pass-the-pillow](https://github.com/976333/LeetCode/tree/master/2582-pass-the-pillow) |
 | [2652-sum-multiples](https://github.com/976333/LeetCode/tree/master/2652-sum-multiples) |
 | [3099-harshad-number](https://github.com/976333/LeetCode/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/976333/LeetCode/tree/master/3280-convert-date-to-binary) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/976333/LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/976333/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/976333/LeetCode/tree/master/2460-apply-operations-to-an-array) |
+| [2582-pass-the-pillow](https://github.com/976333/LeetCode/tree/master/2582-pass-the-pillow) |
 | [2810-faulty-keyboard](https://github.com/976333/LeetCode/tree/master/2810-faulty-keyboard) |
 | [3174-clear-digits](https://github.com/976333/LeetCode/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/976333/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
